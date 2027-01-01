@@ -1,0 +1,27 @@
+# XAMPP / PHP local files
+.env
+.env.*
+*.log
+*.tmp
+*.bak
+*.backup
+*~
+
+# Database backups and dumps
+*_backup_*.sql
+*_dump_*.sql
+*.sql.gz
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Composer / dependencies
+vendor/
+composer.phar
+
+# PHP runtime
+php_errors.log
+session.save/
